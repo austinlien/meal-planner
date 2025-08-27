@@ -1,0 +1,6 @@
+[
+  { "id":"oats","name":"Overnight Oats","tags":["breakfast"],"diet":["vegetarian"],"calories":420,"protein":22,"timeMin":8,"ingredients":["oats","yogurt","berries"] },
+  { "id":"wrap","name":"Chicken Hummus Wrap","tags":["lunch","dinner"],"diet":["high-protein"],"calories":610,"protein":42,"timeMin":15,"ingredients":["tortilla","chicken","hummus","greens"] },
+  { "id":"soba","name":"Cold Soba + Edamame","tags":["lunch","dinner"],"diet":["vegan","dairy-free"],"calories":550,"protein":25,"timeMin":18,"ingredients":["soba","edamame","soy sauce"] },
+  { "id":"yogurt","name":"Greek Yogurt Cup","tags":["breakfast","snack"],"diet":["vegetarian"],"calories":350,"protein":20,"timeMin":3,"ingredients":["yogurt","granola","honey"] }
+]
